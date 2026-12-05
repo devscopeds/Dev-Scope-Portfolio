@@ -108,14 +108,6 @@ export function Navbar() {
               <a href={`mailto:${CONTACT.email}`} className="text-[var(--primary)]">
                 {CONTACT.email}
               </a>
-              <a
-                href={CONTACT.whatsappUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="text-[var(--muted-foreground)]"
-              >
-                WhatsApp: {CONTACT.whatsappDisplay}
-              </a>
             </div>
           </motion.div>
         )}

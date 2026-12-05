@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { ArrowUpRight, Mail, MessageCircle } from 'lucide-react';
+import { ArrowUpRight, Mail } from 'lucide-react';
 import { CONTACT, ROLES } from '../data/content';
 
 export function Bio() {
@@ -66,15 +66,6 @@ export function Bio() {
             >
               <Mail className="h-4 w-4 text-[var(--primary)]" />
               <span>{CONTACT.email}</span>
-            </a>
-            <a
-              href={CONTACT.whatsappUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 text-[var(--foreground)] transition-colors hover:text-[var(--primary)]"
-            >
-              <MessageCircle className="h-4 w-4 text-[var(--primary)]" />
-              <span>WhatsApp: {CONTACT.whatsappDisplay}</span>
             </a>
             <a
               href={CONTACT.linkedinUrl}

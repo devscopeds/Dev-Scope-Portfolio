@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { ArrowUpRight, MessageCircle } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { CONTACT } from '../data/content';
 
 export function Booking() {
@@ -37,16 +37,6 @@ export function Booking() {
             >
               <span>Start a Conversation</span>
               <ArrowUpRight className="h-4 w-4 text-[var(--primary)] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-            </a>
-
-            <a
-              href={CONTACT.whatsappUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2.5 rounded-full border border-[var(--primary-foreground)]/35 px-6 py-4 text-sm font-medium text-[var(--primary-foreground)] transition-colors duration-200 hover:bg-[var(--primary-foreground)]/10"
-            >
-              <MessageCircle className="h-4 w-4" />
-              <span>WhatsApp · {CONTACT.whatsappDisplay}</span>
             </a>
           </div>
         </motion.div>

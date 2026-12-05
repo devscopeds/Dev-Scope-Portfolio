@@ -18,14 +18,6 @@ export function Footer() {
             {CONTACT.email}
           </a>
           <a
-            href={CONTACT.whatsappUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="transition-colors hover:text-[var(--primary)]"
-          >
-            WhatsApp: {CONTACT.whatsappDisplay}
-          </a>
-          <a
             href={CONTACT.linkedinUrl}
             target="_blank"
             rel="noreferrer"

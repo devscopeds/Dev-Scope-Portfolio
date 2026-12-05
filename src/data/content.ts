@@ -1,10 +1,7 @@
 export const CONTACT = {
   brand: 'DevScope',
   name: 'Aman Yadav',
-  email: 'amanyadavcodes@gmail.com',
-  whatsappDisplay: '+91 8808480324',
-  whatsappUrl:
-    "https://wa.me/918808480324?text=Hi%20Aman!%20I%20came%20across%20DevScope%20and%20I'm%20interested%20in%20your%20services.%20I'd%20love%20to%20discuss%20a%20project%20with%20you.%20Could%20we%20connect%3F",
+  email: 'devscope.ds@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/aman-yadav-174029290/',
 };
 
