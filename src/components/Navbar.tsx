@@ -21,9 +21,9 @@ export function Navbar() {
           <a
             href="#top"
             aria-label="DevScope Home"
-            className="text-[var(--foreground)] transition-opacity hover:opacity-85"
+            className="shrink-0 text-[var(--foreground)] transition-opacity hover:opacity-85"
           >
-            <DevScopeLogo iconClassName="h-6 w-auto" />
+            <DevScopeLogo hideWordmarkOnMobile iconClassName="h-6 w-auto" />
           </a>
 
           {/* Desktop Navigation */}

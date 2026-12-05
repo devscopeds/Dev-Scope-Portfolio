@@ -1,5 +1,6 @@
 interface DevScopeLogoProps {
   showWordmark?: boolean;
+  hideWordmarkOnMobile?: boolean;
   showTagline?: boolean;
   iconClassName?: string;
   className?: string;
@@ -7,6 +8,7 @@ interface DevScopeLogoProps {
 
 export function DevScopeLogo({
   showWordmark = true,
+  hideWordmarkOnMobile = false,
   showTagline = false,
   iconClassName = 'h-7 w-auto',
   className = '',
@@ -20,7 +22,9 @@ export function DevScopeLogo({
       />
 
       {showWordmark && (
-        <div className="flex flex-col leading-none">
+        <div
+          className={`flex-col leading-none ${hideWordmarkOnMobile ? 'hidden sm:flex' : 'flex'}`}
+        >
           <div className="relative inline-flex items-center">
             <span className="font-display text-lg font-extrabold tracking-tight text-[var(--foreground)] normal-case">
               DevScope
